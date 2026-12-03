@@ -111,6 +111,26 @@ struct TreeNode: Codable, Identifiable, Hashable {
     let links: [String]
 }
 
+/// A build published from `content/builds`.
+struct RecommendedBuild: Codable, Identifiable {
+    let summary: String
+    let patch: String
+    let build: Build
+    var id: UUID { build.id }
+}
+
+struct Note: Codable, Identifiable {
+    let id: String
+    let date: String
+    let title: String
+    let body: String
+}
+
+struct Content: Codable {
+    let builds: [RecommendedBuild]
+    let notes: [Note]
+}
+
 struct DataVersion: Codable {
     let patch: String
     let updated: String

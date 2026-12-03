@@ -277,6 +277,10 @@ def check(files):
     assert not leftovers, f"unparsed PoB tags in {leftovers[:5]}"
 
 
+def encode(content):
+    return json.dumps(content, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     items, mods = repoe("base_items"), repoe("mods")
     tree, classes = build_tree(json.loads(fetch(GGG_TREE)))
@@ -291,12 +295,19 @@ def main():
     }
     check(files)
     patch = json.loads(fetch(GGG_COMMITS))[0]["commit"]["message"].split("\n")[0]
-    files["version"] = {"patch": patch, "updated": date.today().isoformat()}
+    texts = {name: encode(content) for name, content in files.items()}
     OUT.mkdir(exist_ok=True)
-    for name, content in files.items():
-        text = json.dumps(content, ensure_ascii=False, separators=(",", ":"))
+    version = OUT / "version.json"
+    unchanged = version.exists() and json.loads(version.read_text())["patch"] == patch and all(
+        (OUT / f"{n}.json").exists() and (OUT / f"{n}.json").read_text(encoding="utf-8") == t
+        for n, t in texts.items())
+    if unchanged:
+        print("no changes, patch", patch)
+        return
+    texts["version"] = encode({"patch": patch, "updated": date.today().isoformat()})
+    for name, text in texts.items():
         (OUT / f"{name}.json").write_text(text, encoding="utf-8")
-        print(f"{name:10} {len(content):6}  {len(text) // 1024:6} KB")
+        print(f"{name:10} {len(text) // 1024:6} KB")
     print("patch", patch)
 
 

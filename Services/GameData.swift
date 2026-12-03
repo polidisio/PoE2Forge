@@ -1,7 +1,10 @@
 import Foundation
 
-/// Read-only game data bundled with the app.
+/// Read-only game data and published content, loaded from a folder of JSON files.
 struct GameData {
+    /// Folder shipped inside the app; the offline seed.
+    static let bundled = Bundle.main.resourceURL!
+
     let gems: [Gem]
     let uniques: [Unique]
     let bases: [ItemBase]
@@ -10,18 +13,16 @@ struct GameData {
     let classes: [CharacterClass]
     let nodes: [String: TreeNode]
     let version: DataVersion
+    let content: Content
 
     let gemsById: [String: Gem]
     let uniquesById: [String: Unique]
     let basesById: [String: ItemBase]
     let modsById: [String: ItemMod]
 
-    init(bundle: Bundle = .main) throws {
+    init(directory: URL = GameData.bundled) throws {
         func load<T: Decodable>(_ name: String) throws -> T {
-            guard let url = bundle.url(forResource: name, withExtension: "json") else {
-                throw CocoaError(.fileNoSuchFile, userInfo: [NSFilePathErrorKey: "\(name).json"])
-            }
-            return try JSONDecoder().decode(T.self, from: Data(contentsOf: url))
+            try JSONDecoder().decode(T.self, from: Data(contentsOf: directory.appending(path: "\(name).json")))
         }
         gems = try load("gems")
         uniques = try load("uniques")
@@ -30,6 +31,7 @@ struct GameData {
         augments = try load("augments")
         classes = try load("classes")
         version = try load("version")
+        content = try load("content")
         let tree: [TreeNode] = try load("tree")
         nodes = Dictionary(uniqueKeysWithValues: tree.map { ($0.id, $0) })
         gemsById = Dictionary(uniqueKeysWithValues: gems.map { ($0.id, $0) })
@@ -57,6 +59,14 @@ struct GameData {
             return (replaced.name, replaced.stats)
         }
         return (node.name, node.stats)
+    }
+
+    /// A file ready to drop into `content/builds/`.
+    func export(_ build: Build) -> String {
+        let entry = RecommendedBuild(summary: build.notes, patch: version.patch, build: build)
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
+        return (try? String(decoding: encoder.encode(entry), as: UTF8.self)) ?? ""
     }
 
     /// Plain-text summary, meant to be pasted somewhere for review.

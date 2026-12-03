@@ -2,13 +2,13 @@ import SwiftUI
 
 @main
 struct PoE2ForgeApp: App {
-    private let loaded = Result { try GameData() }
+    @State private var library = DataLibrary()
     @State private var store = BuildStore()
 
     var body: some Scene {
         WindowGroup {
             Group {
-                switch loaded {
+                switch library.data {
                 case .success(let data):
                     MainTabView(data: data)
                 case .failure(let error):
@@ -16,6 +16,8 @@ struct PoE2ForgeApp: App {
                                            description: Text(String(describing: error)))
                 }
             }
+            .task { await library.refresh() }
+            .environment(library)
             .environment(store)
             .preferredColorScheme(.dark)
         }

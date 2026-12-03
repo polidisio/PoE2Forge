@@ -11,21 +11,38 @@ struct BuildsListView: View {
                 if let message = store.errorMessage {
                     Text(message).foregroundStyle(.red)
                 }
-                ForEach(store.builds) { build in
-                    NavigationLink(value: build.id) {
-                        VStack(alignment: .leading) {
-                            Text(build.name)
-                            Text("\(build.className) · level \(build.level)")
-                                .font(.caption).foregroundStyle(.secondary)
+                Section("My builds") {
+                    if store.builds.isEmpty {
+                        Text("Tap + to create one.").foregroundStyle(.secondary)
+                    }
+                    ForEach(store.builds) { build in
+                        NavigationLink(value: build.id) { BuildRow(build: build) }
+                    }
+                    .onDelete { store.delete(at: $0) }
+                }
+                if !data.content.builds.isEmpty {
+                    Section("Recommended") {
+                        ForEach(data.content.builds) { entry in
+                            NavigationLink {
+                                RecommendedBuildView(data: data, entry: entry) { copy in
+                                    store.save(copy)
+                                    path = [copy.id]
+                                }
+                            } label: { BuildRow(build: entry.build) }
                         }
                     }
                 }
-                .onDelete { store.delete(at: $0) }
-            }
-            .overlay {
-                if store.builds.isEmpty {
-                    ContentUnavailableView("No builds yet", systemImage: "person.3",
-                                           description: Text("Tap + to create one."))
+                if !data.content.notes.isEmpty {
+                    Section("Notes") {
+                        ForEach(data.content.notes) { note in
+                            NavigationLink { NoteView(note: note) } label: {
+                                VStack(alignment: .leading) {
+                                    Text(note.title)
+                                    Text(note.date).font(.caption).foregroundStyle(.secondary)
+                                }
+                            }
+                        }
+                    }
                 }
             }
             .navigationTitle("Builds")
@@ -42,6 +59,56 @@ struct BuildsListView: View {
                 }
             }
         }
+    }
+}
+
+struct BuildRow: View {
+    let build: Build
+
+    var body: some View {
+        VStack(alignment: .leading) {
+            Text(build.name)
+            Text("\(build.className) · level \(build.level)")
+                .font(.caption).foregroundStyle(.secondary)
+        }
+    }
+}
+
+struct RecommendedBuildView: View {
+    let data: GameData
+    let entry: RecommendedBuild
+    let onCopy: (Build) -> Void
+
+    var body: some View {
+        List {
+            Section("Patch \(entry.patch)") {
+                Text(entry.summary)
+                Button("Copy to my builds", systemImage: "doc.on.doc") {
+                    var copy = entry.build
+                    copy.id = UUID()
+                    onCopy(copy)
+                }
+            }
+            Section("Details") {
+                Text(data.summary(of: entry.build)).font(.footnote).textSelection(.enabled)
+            }
+        }
+        .navigationTitle(entry.build.name)
+    }
+}
+
+struct NoteView: View {
+    let note: Note
+
+    var body: some View {
+        ScrollView {
+            // Inline Markdown only (bold, links...); line breaks are kept as written.
+            Text((try? AttributedString(markdown: note.body, options: .init(
+                interpretedSyntax: .inlineOnlyPreservingWhitespace))) ?? AttributedString(note.body))
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding()
+        }
+        .navigationTitle(note.title)
     }
 }
 
@@ -133,7 +200,10 @@ struct BuildEditorView: View {
         .navigationTitle(build.name)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ShareLink(item: data.summary(of: build))
+            Menu("Share", systemImage: "square.and.arrow.up") {
+                ShareLink("Share as text", item: data.summary(of: build))
+                ShareLink("Export JSON", item: data.export(build))
+            }
         }
         .sheet(isPresented: $pickingSkill) {
             NavigationStack {

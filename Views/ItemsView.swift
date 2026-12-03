@@ -4,6 +4,7 @@ struct ItemsView: View {
     enum Kind: String, CaseIterable { case uniques = "Uniques", bases = "Bases", augments = "Augments" }
 
     let data: GameData
+    @Environment(DataLibrary.self) private var library
     @State private var kind = Kind.uniques
     @State private var query = ""
 
@@ -14,8 +15,17 @@ struct ItemsView: View {
                     ForEach(Kind.allCases, id: \.self) { Text($0.rawValue).tag($0) }
                 }
                 .pickerStyle(.segmented)
-                Text("Data: patch \(data.version.patch), updated \(data.version.updated)")
+                HStack {
+                    VStack(alignment: .leading) {
+                        Text("Data: patch \(data.version.patch), updated \(data.version.updated)")
+                        if let status = library.status { Text(status) }
+                    }
                     .font(.caption2).foregroundStyle(.secondary)
+                    Spacer()
+                    Button("Check for updates") { Task { await library.refresh() } }
+                        .font(.caption).buttonStyle(.borderless)
+                        .disabled(library.isChecking)
+                }
 
                 switch kind {
                 case .uniques:

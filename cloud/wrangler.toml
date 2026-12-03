@@ -1,0 +1,7 @@
+# Static files only: no Worker code, no secrets. Built by scripts/publish.py.
+name = "poe2forge-data"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[assets]
+directory = "./public"

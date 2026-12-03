@@ -7,96 +7,64 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		00DF7C99D239254572371BB1 /* TemplatePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43E3B6392EA0620336129CD0 /* TemplatePickerView.swift */; };
-		02BCF40E57552D26801BD8E1 /* DPSView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2386E3D16C3B80E1E1FB1DF4 /* DPSView.swift */; };
-		0D1DC332EE378512D9058F4B /* SkillsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 954F8A6484FC95E080905ABF /* SkillsView.swift */; };
-		2255D46A9892835AD2C9EB68 /* BuildEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8F2DF92130D7C8D9CC27BC /* BuildEditorView.swift */; };
-		2311B0EE32063173BC2E130A /* armor.json in Resources */ = {isa = PBXBuildFile; fileRef = BA8D5223DCE391FD728C9C8B /* armor.json */; };
-		23852384147EAB10C89F8B20 /* ComparisonModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0AD261D7489F8D1FB72B36 /* ComparisonModels.swift */; };
-		297CD0787A6C9F206F176D19 /* FlaskModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CC737932781AFAE595B0459 /* FlaskModels.swift */; };
-		4108C328833AFBACBACB81EA /* ProgressView_.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0964F281779EE63A34FE4108 /* ProgressView_.swift */; };
-		49C2C8B67B2CC96403507E7F /* PassiveSkillModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B0C2CA695B029EB5DF63C3 /* PassiveSkillModels.swift */; };
-		5531A5AF45F3DD425286401C /* skillGems.json in Resources */ = {isa = PBXBuildFile; fileRef = F2E889F26FF955411E166C45 /* skillGems.json */; };
-		5C311C287AC8AA6BCBEE6286 /* SlotGearPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B7E67FEC2822B6C78D9225 /* SlotGearPickerView.swift */; };
-		6183CABF77DF422B2DD5EB1D /* PoBExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE659C55EA77C0937263834 /* PoBExportService.swift */; };
-		61A40A1FB380785A51D63D96 /* SkillSocketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 443D9C110BCD056A17523B07 /* SkillSocketView.swift */; };
-		63FE45439942EAA70A65EA32 /* GearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0A5E5461FAECB3D6B2F8F3 /* GearView.swift */; };
-		672DE6022BA08F577F4A0A87 /* passiveSkills.json in Resources */ = {isa = PBXBuildFile; fileRef = 7E9E84023FCA7E245540804C /* passiveSkills.json */; };
+		032CA8573D4FB975D50BCCE9 /* GameData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63E43CAF52075E477B46630 /* GameData.swift */; };
+		19A6E6F88847C2F9DF8996C7 /* GemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79354E8E5173745A67771B44 /* GemsView.swift */; };
+		318E831CA2C4ABD9E19094B1 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B99C50C7534064CAF23A2E8F /* GameModels.swift */; };
+		3C9F29423D80D9C4E5701373 /* bases.json in Resources */ = {isa = PBXBuildFile; fileRef = B7CB7E86C06B255F10CC13B0 /* bases.json */; };
+		3D6ECFC066F64EEA2139A14D /* BuildsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82D0A39CA227ECC35954C50B /* BuildsView.swift */; };
+		4C87BB4CF35B7735A93ADAF0 /* Build.swift in Sources */ = {isa = PBXBuildFile; fileRef = 803025F7D5D4CEC94BCBA177 /* Build.swift */; };
+		571605EE7996CC907871208B /* uniques.json in Resources */ = {isa = PBXBuildFile; fileRef = 37D206290BB0D4C334EA15E7 /* uniques.json */; };
+		64330D3CD89726BEB2590AAE /* version.json in Resources */ = {isa = PBXBuildFile; fileRef = 37BE73679357358ED30E1B31 /* version.json */; };
 		6833BEC3AB7AD1357B5A5EC4 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE26BD302CACD3EC1C06A58 /* MainTabView.swift */; };
-		691D1B3A424C54AE013419EE /* FlaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8081F58B97640B64382A25A0 /* FlaskView.swift */; };
-		6BC56133B9DA224AC4254BA7 /* weapons.json in Resources */ = {isa = PBXBuildFile; fileRef = B0E075395F7CAE9D7A527323 /* weapons.json */; };
 		751D4B6813C2591BCC7E2CB8 /* PoE2ForgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2695158314247299A114644C /* PoE2ForgeApp.swift */; };
-		76F5473E49A9A607D981B007 /* LevelingGuideModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19F1B14715096E840F5EAB3E /* LevelingGuideModels.swift */; };
-		7A8260FFCB122FD277CACB36 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20DD9CA1B48B33EB5561FC4E /* Models.swift */; };
-		7D65BAC1BECD8F362532D74B /* BuildsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B87AAD85EF2ABBE77F48259 /* BuildsListView.swift */; };
-		8474A021DECC58B2B045C5F7 /* PassiveTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009A22BA9B933AAB53C8526B /* PassiveTreeView.swift */; };
-		8BA0CBD2B4068EE5862327DE /* SocketModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D738FFFF2B3623B4A9E930A9 /* SocketModels.swift */; };
-		8F3C0BC7485AA43F411AC04B /* CharacterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E26798F3CF9D61AB86BDF5 /* CharacterView.swift */; };
-		9BE8DE37A84BFD99BA1634B8 /* ExportBuildView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 137103F0BA2746CA9EE721DD /* ExportBuildView.swift */; };
-		9E908F48AF81A62963FD7E93 /* GameDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300176173634DA8DF5231FE6 /* GameDataService.swift */; };
+		78E76BE1EBC2665BB7B206F5 /* PassiveTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC97DF108C7DBAD97E51B961 /* PassiveTreeView.swift */; };
+		7A66D7E59792CCEFCAC89CAE /* augments.json in Resources */ = {isa = PBXBuildFile; fileRef = 2080FE1271890783F9496FAA /* augments.json */; };
+		914691F2A96E347635A8AC52 /* gems.json in Resources */ = {isa = PBXBuildFile; fileRef = 2BF4B6D068D6D36B79813B2B /* gems.json */; };
+		9D6D8D29E2A7EC8CEAC7A191 /* ItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F217D93193B98CE0703E9C54 /* ItemsView.swift */; };
+		ADD3CC17C59FEC0072DFCA4C /* mods.json in Resources */ = {isa = PBXBuildFile; fileRef = 37CC60349E111ACEF1D81093 /* mods.json */; };
 		C299BF0480C7AF171DBE0D0E /* classes.json in Resources */ = {isa = PBXBuildFile; fileRef = A0EE478959F22F1BF303911F /* classes.json */; };
-		D026D8BB70F8459D4E09A5A2 /* UniquesDatabaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB5845119BDB79D7D6AD6872 /* UniquesDatabaseView.swift */; };
-		D0902E9E8C0A63DB2383CDBA /* BuildDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3810C651DBC5025B3E592B2E /* BuildDetailView.swift */; };
-		D20E134F0C03D69CD853EC4A /* EquipmentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1543A0C37D9BDEEF1C74F948 /* EquipmentModels.swift */; };
-		D7388BD8DA9453FD70E18828 /* BuildTemplateModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D273A16671428CE4D8D7B5A2 /* BuildTemplateModels.swift */; };
-		E0FAA00235764A71742BCD88 /* supportGems.json in Resources */ = {isa = PBXBuildFile; fileRef = D654DD43C041220A77475C58 /* supportGems.json */; };
-		E51BFBCF50D2D62136D20214 /* SkillDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45D6CD6170504E42786CCB3E /* SkillDetailView.swift */; };
+		D1A8121D6DCE9FFAA8DAEFCF /* BuildStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5243F0848579B23E2DB57325 /* BuildStore.swift */; };
+		D46832F1D768BC8780BDFDB8 /* tree.json in Resources */ = {isa = PBXBuildFile; fileRef = 953B331E2BC9C7BD43351B33 /* tree.json */; };
 		E88FD67324240728F55ECDF0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8486EF46C43E7673D5136EE9 /* Assets.xcassets */; };
-		F065EABA5BC3611BCC472D54 /* LevelingGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 995283A75110E12A5D1D4ECA /* LevelingGuideView.swift */; };
-		F4EAC5E5C9C6C1DE8A54F8C8 /* RunModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD4EF514CFA31CC95732E3F /* RunModels.swift */; };
-		FBC2BC7BDC7CE119DEAA6F38 /* GearSetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2F0967B97F7D4AD7A9F00BB /* GearSetModels.swift */; };
+		F03F55686273C32865DF7537 /* PoE2ForgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB770F35B5C7B3D4738364D /* PoE2ForgeTests.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		480D73CEF70802EBD2AED768 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 52CE4D7AE9EF6E3A6CF79FBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 90725BBCC0FC1DFCF92980C5;
+			remoteInfo = PoE2Forge;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		009A22BA9B933AAB53C8526B /* PassiveTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassiveTreeView.swift; sourceTree = "<group>"; };
-		0964F281779EE63A34FE4108 /* ProgressView_.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView_.swift; sourceTree = "<group>"; };
-		09B0C2CA695B029EB5DF63C3 /* PassiveSkillModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassiveSkillModels.swift; sourceTree = "<group>"; };
-		137103F0BA2746CA9EE721DD /* ExportBuildView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportBuildView.swift; sourceTree = "<group>"; };
-		13B7E67FEC2822B6C78D9225 /* SlotGearPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotGearPickerView.swift; sourceTree = "<group>"; };
-		1543A0C37D9BDEEF1C74F948 /* EquipmentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentModels.swift; sourceTree = "<group>"; };
-		19F1B14715096E840F5EAB3E /* LevelingGuideModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelingGuideModels.swift; sourceTree = "<group>"; };
-		20DD9CA1B48B33EB5561FC4E /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
-		2386E3D16C3B80E1E1FB1DF4 /* DPSView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DPSView.swift; sourceTree = "<group>"; };
+		1FB770F35B5C7B3D4738364D /* PoE2ForgeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoE2ForgeTests.swift; sourceTree = "<group>"; };
+		2080FE1271890783F9496FAA /* augments.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = augments.json; sourceTree = "<group>"; };
 		2695158314247299A114644C /* PoE2ForgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoE2ForgeApp.swift; sourceTree = "<group>"; };
 		2AE26BD302CACD3EC1C06A58 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
-		300176173634DA8DF5231FE6 /* GameDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDataService.swift; sourceTree = "<group>"; };
-		3810C651DBC5025B3E592B2E /* BuildDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildDetailView.swift; sourceTree = "<group>"; };
-		3B87AAD85EF2ABBE77F48259 /* BuildsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildsListView.swift; sourceTree = "<group>"; };
-		40E26798F3CF9D61AB86BDF5 /* CharacterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterView.swift; sourceTree = "<group>"; };
-		43E3B6392EA0620336129CD0 /* TemplatePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplatePickerView.swift; sourceTree = "<group>"; };
-		443D9C110BCD056A17523B07 /* SkillSocketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillSocketView.swift; sourceTree = "<group>"; };
-		45D6CD6170504E42786CCB3E /* SkillDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillDetailView.swift; sourceTree = "<group>"; };
-		6C8F2DF92130D7C8D9CC27BC /* BuildEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildEditorView.swift; sourceTree = "<group>"; };
-		7E9E84023FCA7E245540804C /* passiveSkills.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = passiveSkills.json; sourceTree = "<group>"; };
-		8081F58B97640B64382A25A0 /* FlaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlaskView.swift; sourceTree = "<group>"; };
+		2BF4B6D068D6D36B79813B2B /* gems.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = gems.json; sourceTree = "<group>"; };
+		37BE73679357358ED30E1B31 /* version.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = version.json; sourceTree = "<group>"; };
+		37CC60349E111ACEF1D81093 /* mods.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mods.json; sourceTree = "<group>"; };
+		37D206290BB0D4C334EA15E7 /* uniques.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = uniques.json; sourceTree = "<group>"; };
+		5243F0848579B23E2DB57325 /* BuildStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildStore.swift; sourceTree = "<group>"; };
+		79354E8E5173745A67771B44 /* GemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GemsView.swift; sourceTree = "<group>"; };
+		803025F7D5D4CEC94BCBA177 /* Build.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Build.swift; sourceTree = "<group>"; };
+		82D0A39CA227ECC35954C50B /* BuildsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildsView.swift; sourceTree = "<group>"; };
 		8486EF46C43E7673D5136EE9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		8BD4EF514CFA31CC95732E3F /* RunModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunModels.swift; sourceTree = "<group>"; };
-		8CC737932781AFAE595B0459 /* FlaskModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlaskModels.swift; sourceTree = "<group>"; };
-		8E0A5E5461FAECB3D6B2F8F3 /* GearView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GearView.swift; sourceTree = "<group>"; };
-		954F8A6484FC95E080905ABF /* SkillsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillsView.swift; sourceTree = "<group>"; };
-		995283A75110E12A5D1D4ECA /* LevelingGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelingGuideView.swift; sourceTree = "<group>"; };
+		953B331E2BC9C7BD43351B33 /* tree.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tree.json; sourceTree = "<group>"; };
 		A0EE478959F22F1BF303911F /* classes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = classes.json; sourceTree = "<group>"; };
-		B0E075395F7CAE9D7A527323 /* weapons.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = weapons.json; sourceTree = "<group>"; };
-		B2F0967B97F7D4AD7A9F00BB /* GearSetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GearSetModels.swift; sourceTree = "<group>"; };
-		BA8D5223DCE391FD728C9C8B /* armor.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = armor.json; sourceTree = "<group>"; };
-		CAE659C55EA77C0937263834 /* PoBExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoBExportService.swift; sourceTree = "<group>"; };
-		CC0AD261D7489F8D1FB72B36 /* ComparisonModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonModels.swift; sourceTree = "<group>"; };
-		D273A16671428CE4D8D7B5A2 /* BuildTemplateModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildTemplateModels.swift; sourceTree = "<group>"; };
-		D654DD43C041220A77475C58 /* supportGems.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = supportGems.json; sourceTree = "<group>"; };
-		D738FFFF2B3623B4A9E930A9 /* SocketModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocketModels.swift; sourceTree = "<group>"; };
+		B7CB7E86C06B255F10CC13B0 /* bases.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bases.json; sourceTree = "<group>"; };
+		B99C50C7534064CAF23A2E8F /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
 		D8FAAC339EAE30460CCF4D73 /* PoE2Forge.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PoE2Forge.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		DB5845119BDB79D7D6AD6872 /* UniquesDatabaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniquesDatabaseView.swift; sourceTree = "<group>"; };
-		F2E889F26FF955411E166C45 /* skillGems.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = skillGems.json; sourceTree = "<group>"; };
+		DC97DF108C7DBAD97E51B961 /* PassiveTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassiveTreeView.swift; sourceTree = "<group>"; };
+		E63E43CAF52075E477B46630 /* GameData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameData.swift; sourceTree = "<group>"; };
+		F217D93193B98CE0703E9C54 /* ItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemsView.swift; sourceTree = "<group>"; };
+		FCD0D8884D6A3CA72928707B /* PoE2ForgeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PoE2ForgeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
-		1F8160BBF9383EC6D8A58A37 /* Components */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Components;
-			sourceTree = "<group>";
-		};
 		2355F2079FA17460E6946AE2 = {
 			isa = PBXGroup;
 			children = (
@@ -104,21 +72,32 @@
 				83E4508EDED532F737FDA322 /* Models */,
 				4817EF63AF57BE4231223849 /* Resources */,
 				85FF38E885FCEC859A3B9914 /* Services */,
+				35D1C3BE9F51C288ACEBA4B4 /* Tests */,
 				F2AB72632E316C82B53BB678 /* Views */,
 				485554D13EB4A1B98CC9C3D2 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
+		35D1C3BE9F51C288ACEBA4B4 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				1FB770F35B5C7B3D4738364D /* PoE2ForgeTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
 		4817EF63AF57BE4231223849 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				BA8D5223DCE391FD728C9C8B /* armor.json */,
 				8486EF46C43E7673D5136EE9 /* Assets.xcassets */,
+				2080FE1271890783F9496FAA /* augments.json */,
+				B7CB7E86C06B255F10CC13B0 /* bases.json */,
 				A0EE478959F22F1BF303911F /* classes.json */,
-				7E9E84023FCA7E245540804C /* passiveSkills.json */,
-				F2E889F26FF955411E166C45 /* skillGems.json */,
-				D654DD43C041220A77475C58 /* supportGems.json */,
-				B0E075395F7CAE9D7A527323 /* weapons.json */,
+				2BF4B6D068D6D36B79813B2B /* gems.json */,
+				37CC60349E111ACEF1D81093 /* mods.json */,
+				953B331E2BC9C7BD43351B33 /* tree.json */,
+				37D206290BB0D4C334EA15E7 /* uniques.json */,
+				37BE73679357358ED30E1B31 /* version.json */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -127,51 +106,16 @@
 			isa = PBXGroup;
 			children = (
 				D8FAAC339EAE30460CCF4D73 /* PoE2Forge.app */,
+				FCD0D8884D6A3CA72928707B /* PoE2ForgeTests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		64A6D9EC91F8F7E98F9AEF44 /* Skills */ = {
-			isa = PBXGroup;
-			children = (
-				45D6CD6170504E42786CCB3E /* SkillDetailView.swift */,
-				954F8A6484FC95E080905ABF /* SkillsView.swift */,
-			);
-			path = Skills;
-			sourceTree = "<group>";
-		};
-		7BBE9269D5C54051C3F10481 /* Builds */ = {
-			isa = PBXGroup;
-			children = (
-				3810C651DBC5025B3E592B2E /* BuildDetailView.swift */,
-				6C8F2DF92130D7C8D9CC27BC /* BuildEditorView.swift */,
-				3B87AAD85EF2ABBE77F48259 /* BuildsListView.swift */,
-				40E26798F3CF9D61AB86BDF5 /* CharacterView.swift */,
-				2386E3D16C3B80E1E1FB1DF4 /* DPSView.swift */,
-				137103F0BA2746CA9EE721DD /* ExportBuildView.swift */,
-				8081F58B97640B64382A25A0 /* FlaskView.swift */,
-				995283A75110E12A5D1D4ECA /* LevelingGuideView.swift */,
-				009A22BA9B933AAB53C8526B /* PassiveTreeView.swift */,
-				443D9C110BCD056A17523B07 /* SkillSocketView.swift */,
-				13B7E67FEC2822B6C78D9225 /* SlotGearPickerView.swift */,
-				43E3B6392EA0620336129CD0 /* TemplatePickerView.swift */,
-			);
-			path = Builds;
 			sourceTree = "<group>";
 		};
 		83E4508EDED532F737FDA322 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				D273A16671428CE4D8D7B5A2 /* BuildTemplateModels.swift */,
-				CC0AD261D7489F8D1FB72B36 /* ComparisonModels.swift */,
-				1543A0C37D9BDEEF1C74F948 /* EquipmentModels.swift */,
-				8CC737932781AFAE595B0459 /* FlaskModels.swift */,
-				B2F0967B97F7D4AD7A9F00BB /* GearSetModels.swift */,
-				19F1B14715096E840F5EAB3E /* LevelingGuideModels.swift */,
-				20DD9CA1B48B33EB5561FC4E /* Models.swift */,
-				09B0C2CA695B029EB5DF63C3 /* PassiveSkillModels.swift */,
-				8BD4EF514CFA31CC95732E3F /* RunModels.swift */,
-				D738FFFF2B3623B4A9E930A9 /* SocketModels.swift */,
+				803025F7D5D4CEC94BCBA177 /* Build.swift */,
+				B99C50C7534064CAF23A2E8F /* GameModels.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -179,19 +123,10 @@
 		85FF38E885FCEC859A3B9914 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				300176173634DA8DF5231FE6 /* GameDataService.swift */,
-				CAE659C55EA77C0937263834 /* PoBExportService.swift */,
+				5243F0848579B23E2DB57325 /* BuildStore.swift */,
+				E63E43CAF52075E477B46630 /* GameData.swift */,
 			);
 			path = Services;
-			sourceTree = "<group>";
-		};
-		9D3C50CBA95622DCA124F4B7 /* Gear */ = {
-			isa = PBXGroup;
-			children = (
-				8E0A5E5461FAECB3D6B2F8F3 /* GearView.swift */,
-				DB5845119BDB79D7D6AD6872 /* UniquesDatabaseView.swift */,
-			);
-			path = Gear;
 			sourceTree = "<group>";
 		};
 		D24FDB8F27BCD9E7F1CC095D /* App */ = {
@@ -205,27 +140,36 @@
 		F2AB72632E316C82B53BB678 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				82D0A39CA227ECC35954C50B /* BuildsView.swift */,
+				79354E8E5173745A67771B44 /* GemsView.swift */,
+				F217D93193B98CE0703E9C54 /* ItemsView.swift */,
 				2AE26BD302CACD3EC1C06A58 /* MainTabView.swift */,
-				7BBE9269D5C54051C3F10481 /* Builds */,
-				1F8160BBF9383EC6D8A58A37 /* Components */,
-				9D3C50CBA95622DCA124F4B7 /* Gear */,
-				FFD6919C8275FBBB03887A0C /* Progress */,
-				64A6D9EC91F8F7E98F9AEF44 /* Skills */,
+				DC97DF108C7DBAD97E51B961 /* PassiveTreeView.swift */,
 			);
 			path = Views;
-			sourceTree = "<group>";
-		};
-		FFD6919C8275FBBB03887A0C /* Progress */ = {
-			isa = PBXGroup;
-			children = (
-				0964F281779EE63A34FE4108 /* ProgressView_.swift */,
-			);
-			path = Progress;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		07B05C58C5C1091819A3D48C /* PoE2ForgeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD1C678B69F961CFEF8C2496 /* Build configuration list for PBXNativeTarget "PoE2ForgeTests" */;
+			buildPhases = (
+				7ED8D06DFFB75DEFA5559034 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				760D36899C61B71FA1E63B8A /* PBXTargetDependency */,
+			);
+			name = PoE2ForgeTests;
+			packageProductDependencies = (
+			);
+			productName = PoE2ForgeTests;
+			productReference = FCD0D8884D6A3CA72928707B /* PoE2ForgeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		90725BBCC0FC1DFCF92980C5 /* PoE2Forge */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 6A1C62E5B2D250368745FD51 /* Build configuration list for PBXNativeTarget "PoE2Forge" */;
@@ -251,8 +195,12 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1500;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					07B05C58C5C1091819A3D48C = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
 					90725BBCC0FC1DFCF92980C5 = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
@@ -260,7 +208,6 @@
 				};
 			};
 			buildConfigurationList = FC0166FE8AF8B8338EF1B7DD /* Build configuration list for PBXProject "PoE2Forge" */;
-			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -270,10 +217,12 @@
 			mainGroup = 2355F2079FA17460E6946AE2;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
+			productRefGroup = 485554D13EB4A1B98CC9C3D2 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				90725BBCC0FC1DFCF92980C5 /* PoE2Forge */,
+				07B05C58C5C1091819A3D48C /* PoE2ForgeTests */,
 			);
 		};
 /* End PBXProject section */
@@ -284,12 +233,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				E88FD67324240728F55ECDF0 /* Assets.xcassets in Resources */,
-				2311B0EE32063173BC2E130A /* armor.json in Resources */,
+				7A66D7E59792CCEFCAC89CAE /* augments.json in Resources */,
+				3C9F29423D80D9C4E5701373 /* bases.json in Resources */,
 				C299BF0480C7AF171DBE0D0E /* classes.json in Resources */,
-				672DE6022BA08F577F4A0A87 /* passiveSkills.json in Resources */,
-				5531A5AF45F3DD425286401C /* skillGems.json in Resources */,
-				E0FAA00235764A71742BCD88 /* supportGems.json in Resources */,
-				6BC56133B9DA224AC4254BA7 /* weapons.json in Resources */,
+				914691F2A96E347635A8AC52 /* gems.json in Resources */,
+				ADD3CC17C59FEC0072DFCA4C /* mods.json in Resources */,
+				D46832F1D768BC8780BDFDB8 /* tree.json in Resources */,
+				571605EE7996CC907871208B /* uniques.json in Resources */,
+				64330D3CD89726BEB2590AAE /* version.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -300,41 +251,36 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D0902E9E8C0A63DB2383CDBA /* BuildDetailView.swift in Sources */,
-				2255D46A9892835AD2C9EB68 /* BuildEditorView.swift in Sources */,
-				D7388BD8DA9453FD70E18828 /* BuildTemplateModels.swift in Sources */,
-				7D65BAC1BECD8F362532D74B /* BuildsListView.swift in Sources */,
-				8F3C0BC7485AA43F411AC04B /* CharacterView.swift in Sources */,
-				23852384147EAB10C89F8B20 /* ComparisonModels.swift in Sources */,
-				02BCF40E57552D26801BD8E1 /* DPSView.swift in Sources */,
-				D20E134F0C03D69CD853EC4A /* EquipmentModels.swift in Sources */,
-				9BE8DE37A84BFD99BA1634B8 /* ExportBuildView.swift in Sources */,
-				297CD0787A6C9F206F176D19 /* FlaskModels.swift in Sources */,
-				691D1B3A424C54AE013419EE /* FlaskView.swift in Sources */,
-				9E908F48AF81A62963FD7E93 /* GameDataService.swift in Sources */,
-				FBC2BC7BDC7CE119DEAA6F38 /* GearSetModels.swift in Sources */,
-				63FE45439942EAA70A65EA32 /* GearView.swift in Sources */,
-				76F5473E49A9A607D981B007 /* LevelingGuideModels.swift in Sources */,
-				F065EABA5BC3611BCC472D54 /* LevelingGuideView.swift in Sources */,
+				4C87BB4CF35B7735A93ADAF0 /* Build.swift in Sources */,
+				D1A8121D6DCE9FFAA8DAEFCF /* BuildStore.swift in Sources */,
+				3D6ECFC066F64EEA2139A14D /* BuildsView.swift in Sources */,
+				032CA8573D4FB975D50BCCE9 /* GameData.swift in Sources */,
+				318E831CA2C4ABD9E19094B1 /* GameModels.swift in Sources */,
+				19A6E6F88847C2F9DF8996C7 /* GemsView.swift in Sources */,
+				9D6D8D29E2A7EC8CEAC7A191 /* ItemsView.swift in Sources */,
 				6833BEC3AB7AD1357B5A5EC4 /* MainTabView.swift in Sources */,
-				7A8260FFCB122FD277CACB36 /* Models.swift in Sources */,
-				49C2C8B67B2CC96403507E7F /* PassiveSkillModels.swift in Sources */,
-				8474A021DECC58B2B045C5F7 /* PassiveTreeView.swift in Sources */,
-				6183CABF77DF422B2DD5EB1D /* PoBExportService.swift in Sources */,
+				78E76BE1EBC2665BB7B206F5 /* PassiveTreeView.swift in Sources */,
 				751D4B6813C2591BCC7E2CB8 /* PoE2ForgeApp.swift in Sources */,
-				4108C328833AFBACBACB81EA /* ProgressView_.swift in Sources */,
-				F4EAC5E5C9C6C1DE8A54F8C8 /* RunModels.swift in Sources */,
-				E51BFBCF50D2D62136D20214 /* SkillDetailView.swift in Sources */,
-				61A40A1FB380785A51D63D96 /* SkillSocketView.swift in Sources */,
-				0D1DC332EE378512D9058F4B /* SkillsView.swift in Sources */,
-				5C311C287AC8AA6BCBEE6286 /* SlotGearPickerView.swift in Sources */,
-				8BA0CBD2B4068EE5862327DE /* SocketModels.swift in Sources */,
-				00DF7C99D239254572371BB1 /* TemplatePickerView.swift in Sources */,
-				D026D8BB70F8459D4E09A5A2 /* UniquesDatabaseView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7ED8D06DFFB75DEFA5559034 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F03F55686273C32865DF7537 /* PoE2ForgeTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		760D36899C61B71FA1E63B8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 90725BBCC0FC1DFCF92980C5 /* PoE2Forge */;
+			targetProxy = 480D73CEF70802EBD2AED768 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		636ED4D879DEC00F60A554F8 /* Release */ = {
@@ -386,7 +332,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 2.0.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -394,6 +340,23 @@
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		9D79E57165EB2FACD6A65CAA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.poe2forge.PoE2ForgeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PoE2Forge.app/PoE2Forge";
 			};
 			name = Release;
 		};
@@ -452,7 +415,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 2.0.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -470,11 +433,8 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_GENERATION_MODE = GeneratedFile;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -484,10 +444,26 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.poe2forge.app;
 				SDKROOT = iphoneos;
-				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
+		};
+		FB1A683E9265EA30E114DB0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.poe2forge.PoE2ForgeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PoE2Forge.app/PoE2Forge";
+			};
+			name = Debug;
 		};
 		FBFD1B41349BF293AAE48B6B /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -495,11 +471,8 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_GENERATION_MODE = GeneratedFile;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -509,7 +482,6 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.poe2forge.app;
 				SDKROOT = iphoneos;
-				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -522,6 +494,15 @@
 			buildConfigurations = (
 				FBFD1B41349BF293AAE48B6B /* Debug */,
 				ED5C41A8B517F51473DABEDC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AD1C678B69F961CFEF8C2496 /* Build configuration list for PBXNativeTarget "PoE2ForgeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB1A683E9265EA30E114DB0A /* Debug */,
+				9D79E57165EB2FACD6A65CAA /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

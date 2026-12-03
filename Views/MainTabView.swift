@@ -1,61 +1,47 @@
 import SwiftUI
 
 struct MainTabView: View {
-    @EnvironmentObject var gameData: GameDataService
-    @State private var selectedTab = 0
-    
+    let data: GameData
+
     var body: some View {
-        TabView(selection: $selectedTab) {
-            SkillsView()
-                .tabItem {
-                    Label("Skills", systemImage: "wand.and.stars")
-                }
-                .tag(0)
-            
-            GearView()
-                .tabItem {
-                    Label("Gear", systemImage: "shield")
-                }
-                .tag(1)
-            
-            BuildsListView()
-                .tabItem {
-                    Label("Builds", systemImage: "person.3")
-                }
-                .tag(2)
-            
-            ProgressView_()
-                .tabItem {
-                    Label("Progress", systemImage: "chart.bar")
-                }
-                .tag(3)
+        TabView {
+            GemsView(data: data)
+                .tabItem { Label("Gems", systemImage: "wand.and.stars") }
+            ItemsView(data: data)
+                .tabItem { Label("Items", systemImage: "shield") }
+            BuildsListView(data: data)
+                .tabItem { Label("Builds", systemImage: "person.3") }
         }
-        .tint(Color(hex: "e07020"))
+        .tint(.forge)
     }
 }
 
 extension Color {
+    static let forge = Color(hex: "e07020")
+    static let unique = Color(hex: "d97a34")
+
     init(hex: String) {
-        let hex = hex.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)
-        var int: UInt64 = 0
-        Scanner(string: hex).scanHexInt64(&int)
-        let a, r, g, b: UInt64
-        switch hex.count {
-        case 3:
-            (a, r, g, b) = (255, (int >> 8) * 17, (int >> 4 & 0xF) * 17, (int & 0xF) * 17)
-        case 6:
-            (a, r, g, b) = (255, int >> 16, int >> 8 & 0xFF, int & 0xFF)
-        case 8:
-            (a, r, g, b) = (int >> 24, int >> 16 & 0xFF, int >> 8 & 0xFF, int & 0xFF)
-        default:
-            (a, r, g, b) = (1, 1, 1, 0)
+        var value: UInt64 = 0
+        Scanner(string: hex).scanHexInt64(&value)
+        self.init(.sRGB,
+                  red: Double(value >> 16 & 0xFF) / 255,
+                  green: Double(value >> 8 & 0xFF) / 255,
+                  blue: Double(value & 0xFF) / 255)
+    }
+
+    static func gem(_ code: String) -> Color {
+        switch code {
+        case "r": .red
+        case "g": .green
+        case "b": .blue
+        default: .gray
         }
-        self.init(
-            .sRGB,
-            red: Double(r) / 255,
-            green: Double(g) / 255,
-            blue: Double(b) / 255,
-            opacity: Double(a) / 255
-        )
+    }
+}
+
+extension String {
+    /// True if every word of `query` appears in the string.
+    func matches(_ query: String) -> Bool {
+        query.split(separator: " ").allSatisfy { localizedCaseInsensitiveContains($0) }
     }
 }

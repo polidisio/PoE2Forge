@@ -2,13 +2,22 @@ import SwiftUI
 
 @main
 struct PoE2ForgeApp: App {
-    @StateObject private var gameData = GameDataService()
-    
+    private let loaded = Result { try GameData() }
+    @State private var store = BuildStore()
+
     var body: some Scene {
         WindowGroup {
-            MainTabView()
-                .environmentObject(gameData)
-                .preferredColorScheme(.dark)
+            Group {
+                switch loaded {
+                case .success(let data):
+                    MainTabView(data: data)
+                case .failure(let error):
+                    ContentUnavailableView("Game data failed to load", systemImage: "exclamationmark.triangle",
+                                           description: Text(String(describing: error)))
+                }
+            }
+            .environment(store)
+            .preferredColorScheme(.dark)
         }
     }
 }

@@ -6,6 +6,8 @@ Nothing is written unless every source parses and passes the checks.
 """
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -15,8 +17,10 @@ REPOE = "https://repoe-fork.github.io/poe2/{}.min.json"
 GGG_TREE = "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/HEAD/data.json"
 GGG_COMMITS = "https://api.github.com/repos/grindinggear/poe2-skilltree-export/commits?per_page=1"
 POB = "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/HEAD/src/Data/Uniques/{}.lua"
-POB_SLOTS = ("amulet axe belt body boots bow claw crossbow dagger flail flask focus gloves helmet "
-             "jewel mace quiver ring sceptre shield soulcore spear staff sword talisman").split()
+# PoB split shield.lua into buckler/crestshield/targe/towershield (2026-12).
+POB_SLOTS = ("amulet axe belt body boots bow buckler claw crestshield crossbow dagger flail flask "
+             "focus gloves helmet jewel mace quiver ring sceptre soulcore spear staff sword "
+             "talisman targe towershield").split()
 EQUIPMENT = {
     "Amulet", "Ring", "Belt", "Helmet", "Body Armour", "Gloves", "Boots", "Shield", "Buckler",
     "Focus", "Quiver", "Bow", "Crossbow", "Wand", "Staff", "Warstaff", "Sceptre", "Spear",
@@ -30,10 +34,24 @@ POB_HEADER = re.compile(
 )
 
 
-def fetch(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "poe2-data-updater"})
-    with urllib.request.urlopen(request, timeout=120) as response:
-        return response.read().decode("utf-8")
+def fetch(url, attempts=5):
+    # Sources rate-limit bursts (raw.githubusercontent.com answers 429 when
+    # the unique slots are fetched back to back); retry with backoff.
+    for attempt in range(attempts):
+        request = urllib.request.Request(url, headers={"User-Agent": "poe2-data-updater"})
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:
+                return response.read().decode("utf-8")
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == attempts - 1:
+                raise
+            retry_after = error.headers.get("Retry-After") if error.headers else None
+            delay = float(retry_after) if retry_after and retry_after.isdigit() else 2 ** attempt * 5
+            time.sleep(min(delay, 120))
+        except urllib.error.URLError:
+            if attempt == attempts - 1:
+                raise
+            time.sleep(2 ** attempt * 5)
 
 
 def repoe(name):
